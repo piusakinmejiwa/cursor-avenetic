@@ -1,0 +1,2 @@
+# cursor-avenetic
+Cursor 
